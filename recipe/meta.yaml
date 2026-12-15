@@ -3,7 +3,7 @@
 
 package:
   name: r-breakdown
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9b530418211f43aeba95490f3d4fda13117c3014d458ae68c728ed3b8bc702dc
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
